@@ -1,0 +1,121 @@
+nav[aria-label="Quick Navigation"] .column.is-narrow {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.xbox-nav-bar {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto !important;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    flex-wrap: nowrap !important;
+    white-space: nowrap;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.xbox-nav-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.xbox-nav-bar::before,
+.xbox-nav-bar::after {
+    content: "";
+    flex: 1 0 0px;
+}
+
+.xbox-nav-bar .xbox-nav-chip {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+}
+
+.xbox-nav-bar .xbox-nav-chip + .xbox-nav-chip {
+    position: relative;
+}
+
+.xbox-nav-bar .xbox-nav-chip + .xbox-nav-chip::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 20%;
+    bottom: 20%;
+    width: 1px;
+    background-color: var(--canvas-brown, #9c8d78);
+    pointer-events: none;
+}
+
+/* Single scrollbar rail: hover-revealed on desktop, always visible on touch/mobile. */
+.xbox-nav-rail {
+    position: relative;
+    height: 8px;
+    margin: 4px 12px 2px;
+    border-radius: 999px;
+    background-color: var(--canvas-brown-alpha-dark, rgba(156, 141, 120, 0.25));
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    overflow: hidden;
+    touch-action: none;
+}
+
+.xbox-nav-rail.is-overflowing.is-dragging,
+.xbox-nav-rail.is-overflowing.is-interacting {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    nav[aria-label="Quick Navigation"]:hover .xbox-nav-rail.is-overflowing,
+    nav[aria-label="Quick Navigation"]:focus-within .xbox-nav-rail.is-overflowing {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+@media (hover: none), (pointer: coarse) {
+    .xbox-nav-rail.is-overflowing {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+.xbox-nav-rail-thumb {
+    height: 100%;
+    width: 100%;
+    min-width: 40px;
+    border-radius: 999px;
+    background-color: var(--canvas-brown, #9c8d78);
+    transform: translate3d(0, 0, 0);
+    cursor: grab;
+    touch-action: none;
+}
+
+.xbox-nav-rail-thumb:active,
+.xbox-nav-rail.is-dragging .xbox-nav-rail-thumb {
+    cursor: grabbing;
+    background-color: var(--canvas-brown-bright, #b8aa96);
+    box-shadow: 0 0 8px var(--canvas-brown-glow-intense, rgba(156, 141, 120, 0.6));
+}
+
+@media (prefers-color-scheme: light) {
+    .xbox-nav-bar .xbox-nav-chip + .xbox-nav-chip::before {
+        background-color: var(--canvas-brown-dark, #6e6252);
+    }
+
+    .xbox-nav-rail {
+        background-color: rgba(110, 98, 82, 0.2);
+    }
+
+    .xbox-nav-rail-thumb {
+        background-color: var(--canvas-brown-dark, #6e6252);
+    }
+}

@@ -1,0 +1,113 @@
+.security-anchor {
+    scroll-margin-top: 2rem;
+}
+
+.security-anchor.modern-tile,
+article.modern-tile.security-anchor,
+.main-content-stack > .modern-tile.security-anchor,
+.main-content-stack > article.modern-tile.security-anchor.accent-danger {
+    border: 1px solid var(--canvas-brown, #9c8d78) !important;
+    border-left: 4px solid var(--canvas-brown, #9c8d78) !important;
+    border-left-color: var(--canvas-brown, #9c8d78) !important;
+    box-shadow: 0 0 20px var(--canvas-brown-glow, rgba(156, 141, 120, 0.35)) !important;
+    background: rgba(20, 17, 14, 0.95) !important;
+}
+
+.security-anchor.modern-tile::before,
+article.modern-tile.security-anchor::before {
+    background: var(--canvas-brown, #9c8d78) !important;
+    width: 4px !important;
+}
+
+.security-anchor .security-title,
+.security-anchor .security-heading,
+.security-anchor .security-icon {
+    color: var(--canvas-brown, #9c8d78) !important;
+}
+
+.security-anchor .security-title {
+    text-shadow: 0 0 10px var(--canvas-brown-glow-intense, rgba(156, 141, 120, 0.6));
+}
+
+.security-anchor .security-box {
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--canvas-brown, #9c8d78) !important;
+    border-left: 3px solid var(--canvas-brown, #9c8d78) !important;
+}
+
+.security-anchor .security-heading {
+    scroll-margin-top: 100px;
+}
+
+.security-anchor .security-diagram-btn {
+    background-color: var(--canvas-brown, #9c8d78) !important;
+    color: #0d1117 !important;
+    border: 1px solid var(--canvas-brown-bright, #b8aa96) !important;
+    font-weight: bold !important;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.security-anchor .security-diagram-btn:hover {
+    background-color: var(--canvas-brown-bright, #b8aa96) !important;
+    border-color: var(--canvas-brown-bright, #b8aa96) !important;
+    box-shadow: 0 0 10px var(--canvas-brown-glow-intense, rgba(156, 141, 120, 0.6));
+}
+
+.security-anchor .security-callout {
+    background-color: var(--canvas-brown-alpha-light, rgba(156, 141, 120, 0.08)) !important;
+    border: 1px solid var(--canvas-brown, #9c8d78) !important;
+    border-left: 3px solid var(--canvas-brown, #9c8d78) !important;
+}
+
+@media (prefers-color-scheme: light) {
+    .security-anchor.modern-tile,
+    article.modern-tile.security-anchor,
+    .main-content-stack > .modern-tile.security-anchor,
+    .main-content-stack > article.modern-tile.security-anchor.accent-danger {
+        background: #ffffff !important;
+        border: 1px solid var(--canvas-brown-dark, #6e6252) !important;
+        border-left: 4px solid var(--canvas-brown-dark, #6e6252) !important;
+        border-left-color: var(--canvas-brown-dark, #6e6252) !important;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+    }
+
+    .security-anchor.modern-tile::before,
+    article.modern-tile.security-anchor::before {
+        background: var(--canvas-brown-dark, #6e6252) !important;
+    }
+
+    .security-anchor .security-title,
+    .security-anchor .security-heading,
+    .security-anchor .security-icon {
+        color: var(--canvas-brown-dark, #6e6252) !important;
+        text-shadow: none !important;
+    }
+
+    .security-anchor .security-box {
+        background-color: #f8fafc !important;
+        border: 1px solid var(--canvas-brown-dark, #6e6252) !important;
+        border-left: 3px solid var(--canvas-brown-dark, #6e6252) !important;
+    }
+
+    .security-anchor .security-diagram-btn {
+        background-color: var(--canvas-brown-dark, #6e6252) !important;
+        border: 1px solid var(--canvas-brown-dark, #6e6252) !important;
+        color: #ffffff !important;
+    }
+
+    .security-anchor .security-diagram-btn:hover {
+        background-color: var(--canvas-brown, #9c8d78) !important;
+        border-color: var(--canvas-brown, #9c8d78) !important;
+    }
+
+    .security-anchor .security-callout {
+        background-color: rgba(110, 98, 82, 0.06) !important;
+        border: 1px solid var(--canvas-brown-dark, #6e6252) !important;
+        border-left: 3px solid var(--canvas-brown-dark, #6e6252) !important;
+        color: #1e293b !important;
+    }
+
+    .security-anchor .security-callout p {
+        color: #334155 !important;
+    }
+}
